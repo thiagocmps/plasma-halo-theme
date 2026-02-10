@@ -1,0 +1,15 @@
+[Libinput][10182][480][GXTP7863:00 27C6:01E0 Touchpad]
+NaturalScroll=true
+PointerAcceleration=0.200
+
+[Libinput][9354][23343][XCTECH Wireless-Receiver]
+PointerAcceleration=-0.600
+PointerAccelerationProfile=1
+
+[Libinput][9580][109][HUION Huion Tablet_H580X]
+LeftHanded=true
+OutputArea=0,0,1,1.1109375000000001
+OutputUuid=4121f315-183a-45bb-aaee-1a1503f300fb
+
+[Mouse]
+cursorTheme=Win10OS-cursors

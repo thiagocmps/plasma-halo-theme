@@ -1,0 +1,10 @@
+[Daemon]
+Timeout=15
+
+[Greeter]
+WallpaperPlugin=org.kde.slideshow
+
+[Greeter][Wallpaper][org.kde.slideshow][General]
+Image=file:///home/thiago/Imagens/Wallpapers/halo sem blur.jpg
+SlidePaths=/home/thiago/Imagens/Wallpapers/
+SlideshowMode=3

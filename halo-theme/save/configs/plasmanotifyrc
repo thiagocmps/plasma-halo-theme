@@ -1,0 +1,17 @@
+[Applications][code]
+Seen=true
+
+[Applications][discord]
+Seen=true
+
+[Applications][firefox]
+Seen=true
+
+[Applications][hydralauncher]
+Seen=true
+
+[Applications][teams]
+Seen=true
+
+[Notifications]
+LowPriorityPopups=false

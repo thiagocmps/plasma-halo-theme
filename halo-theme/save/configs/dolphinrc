@@ -1,0 +1,23 @@
+[DetailsMode]
+PreviewSize=64
+
+[General]
+Version=202
+ViewPropsTimestamp=1770504101
+
+[IconsMode]
+PreviewSize=48
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=comicbookthumbnail,cursorthumbnail,djvuthumbnail,imagethumbnail,svgthumbnail,appimagethumbnail,fontthumbnail,ebookthumbnail,windowsimagethumbnail,directorythumbnail,opendocumentthumbnail,exrthumbnail,kraorathumbnail,jpegthumbnail,windowsexethumbnail,audiothumbnail,glycin-image-rs,heif,glycin-jxl,glycin-svg,glycin-heif
+
+[ViewPropertiesDialog]
+2 screens: Height=584
+2 screens: Width=488

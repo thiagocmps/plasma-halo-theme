@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "adolfo@librepixels.com",
+                "Name": "zayronxio"
+            }
+        ],
+        "Id": "simplyAmountain",
+        "License": "gpl3.0",
+        "Name": "simply A mountain",
+        "Name[x-test]": "xxsimplyAmountainxx"
+        }
+    }
+

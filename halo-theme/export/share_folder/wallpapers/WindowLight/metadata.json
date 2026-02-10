@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "zayronxio.gm@gmail.com",
+                "Name": "zayronxio"
+            }
+        ],
+        "Id": "WindowLight",
+        "License": "gpl3.0",
+        "Name": "Window Light",
+        "Name[x-test]": "xxWindowLightxx"
+        }
+    }
+

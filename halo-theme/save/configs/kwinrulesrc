@@ -1,0 +1,160 @@
+[05302693-9c68-41ac-b6cd-d72db4db634d]
+Description=Configurações de aplicativo para org.inkscape.Inkscape
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=\sorg.inkscape.Inkscape
+wmclasscomplete=true
+wmclassmatch=1
+
+[17c9a1ad-df72-4ac8-a012-68ca8557d15e]
+Description=Transparencia exceção (Prismlauncher)
+opacityactiverule=2
+opacityinactiverule=2
+title=Minecraft 1.21.10
+wmclass=Minecraft 1.21.10 Minecraft 1.21.10
+wmclasscomplete=true
+wmclassmatch=1
+
+[28a45d3d-7ff8-4138-8e2b-a05aed0408a0]
+Description=Bug do hydra
+opacityactive=0
+opacityactiverule=2
+opacityinactive=0
+opacityinactiverule=2
+wmclass=plasmashell plasmashell
+wmclasscomplete=true
+wmclassmatch=1
+
+[59004101-efc1-44b6-98c6-c5c952268a2e]
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=code Code
+wmclasscomplete=true
+wmclassmatch=1
+
+[5ed609f5-cb8b-4972-992d-169e519d8212]
+Description=Transparencia exceção (krita)
+opacityactiverule=2
+opacityinactiverule=2
+types=66487
+wmclass=krita krita
+wmclasscomplete=true
+wmclassmatch=1
+
+[66216a92-1066-43e3-b6a7-efe700d841ce]
+Description=Transparencia exceção (vscode)
+opacityactiverule=2
+opacityinactiverule=2
+types=66487
+wmclass=code Code
+wmclasscomplete=true
+wmclassmatch=1
+
+[6897de01-0dc4-4a32-9c94-993b61cb755e]
+Description=Transparencia de janelas
+opacityactive=85
+opacityactiverule=2
+opacityinactive=80
+opacityinactiverule=2
+wmclasscomplete=true
+wmclassmatch=1
+
+[6f82fafe-5fc9-45f6-812c-e637f95b10a1]
+Description=transparencia ultrakill
+maximizehoriz=true
+maximizehorizrule=3
+maximizevert=true
+maximizevertrule=3
+opacityactiverule=2
+opacityinactiverule=2
+title=ULTRAKILL
+wmclass=ULTRAKILL.x86_64 ULTRAKILL.x86_64
+wmclasscomplete=true
+wmclassmatch=1
+
+[8e12fa44-d152-412b-8341-232d5f13701a]
+Description=Configurações de nova janela
+wmclasscomplete=true
+
+[914fbec2-f2c5-4a74-b911-e74ec9ca4fd5]
+Description=Transparencia exceção (Firefox)
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=firefox firefox
+wmclasscomplete=true
+wmclassmatch=1
+
+[91f85ded-467c-463f-b1a8-82fb154e5d5f]
+Description=Cópia de Transparencia exceção (hydra)
+opacityactiverule=2
+opacityinactiverule=2
+title=Hydra Launcher
+wmclass=plasmashell plasmashell
+wmclasscomplete=true
+wmclassmatch=1
+
+[9516302e-f1aa-4f33-b9c3-f8726fd913b5]
+Description=Transparencia exceção (steam)
+opacityactiverule=2
+opacityinactiverule=2
+types=66487
+wmclass=steamwebhelper steam
+wmclasscomplete=true
+wmclassmatch=1
+
+[9a2ecf70-b96b-4ae9-be0e-2edd2a8e30d3]
+Description=Transparencia Rofi
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=rofi
+wmclassmatch=1
+
+[General]
+count=16
+rules=fd63e563-971e-41ce-a015-9e3f7b194509,e0fb4135-06b6-4dea-9726-216bcd17b895,05302693-9c68-41ac-b6cd-d72db4db634d,cbfdd123-eeb6-4acf-81c8-c738d041daf6,d9ee65e2-7b4d-44f7-beeb-8f761ffc4f59,b5d316fe-1a07-4ee9-8391-91379baf6837,17c9a1ad-df72-4ac8-a012-68ca8557d15e,91f85ded-467c-463f-b1a8-82fb154e5d5f,914fbec2-f2c5-4a74-b911-e74ec9ca4fd5,66216a92-1066-43e3-b6a7-efe700d841ce,9516302e-f1aa-4f33-b9c3-f8726fd913b5,5ed609f5-cb8b-4972-992d-169e519d8212,9a2ecf70-b96b-4ae9-be0e-2edd2a8e30d3,28a45d3d-7ff8-4138-8e2b-a05aed0408a0,6f82fafe-5fc9-45f6-812c-e637f95b10a1,6897de01-0dc4-4a32-9c94-993b61cb755e
+
+[b5d316fe-1a07-4ee9-8391-91379baf6837]
+Description=Transparencia exceção (spotify)
+opacityactiverule=2
+opacityinactiverule=2
+title=Spotify Premium
+wmclass=spotify Spotify
+wmclasscomplete=true
+wmclassmatch=1
+
+[cbfdd123-eeb6-4acf-81c8-c738d041daf6]
+Description=Transparencia exceção (inkscape)
+opacityactiverule=2
+opacityinactiverule=2
+title=*background.svg - Inkscape
+wmclass=org.inkscape.Inkscape
+wmclasscomplete=true
+wmclassmatch=1
+
+[d9ee65e2-7b4d-44f7-beeb-8f761ffc4f59]
+Description=Configurações de aplicativo para hydralauncher
+clientmachine=localhost
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=hydralauncher
+wmclassmatch=1
+
+[e0fb4135-06b6-4dea-9726-216bcd17b895]
+Description=Configurações de janela para Lunacy
+clientmachine=localhost
+opacityactiverule=2
+opacityinactiverule=2
+title=Lunacy
+titlematch=1
+types=1
+wmclass=Lunacy Lunacy
+wmclasscomplete=true
+wmclassmatch=1
+
+[fd63e563-971e-41ce-a015-9e3f7b194509]
+Description=Silksong transparencia
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=Hollow Knight Silksong Hollow Knight Silksong
+wmclasscomplete=true
+wmclassmatch=1
